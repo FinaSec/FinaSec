@@ -8,6 +8,6 @@ I’m a cybersecurity student pursuing SOC analyst roles. My portfolio documents
 2. [Wireshark Malware Traffic Analysis](https://github.com/FinaSec/wireshark-malware-traffic-analysis) — I identified the workstation associated with suspicious traffic using DHCP and NetBIOS evidence, then traced its DNS and HTTP activity.
 3. [Cybersecurity Home Lab](https://github.com/FinaSec/Cybersecurity_Home_LAb) — I configured Windows 11 logon auditing and account lockout policies and documented firewall validation in a separate lab.
 4. [Metasploitable Vulnerability Assessment](https://github.com/FinaSec/Metasploitable-Vulnerability-Assessment) — I used Nmap and Nessus to assess a lab host, remediated a weak VNC credential, and verified the result with a rescan.
-5. [Vulnerability Management in a Cyber Range](https://github.com/FinaSec/Vulnerability-Management-Cyber-Range) — I combined network discovery, web scanner triage, and a Wazuh CIS benchmark assessment to document remediation priorities.
+5. [Vulnerability Management in a Cyber Range](https://github.com/FinaSec/Vulnerability-Management-Cyber-Range) — I used Nmap for service discovery, compared Nikto and ZAP web findings, and assessed Windows 11 against a CIS benchmark in Wazuh.
 
 For infrastructure work, see [Proxmox Backup and Recovery](https://github.com/FinaSec/proxmox-backup-and-recovery) and my [IT Infrastructure Portfolio](https://github.com/FinaSec/IT-Infrastructure-Portfolio).
