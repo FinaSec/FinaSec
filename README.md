@@ -1,13 +1,47 @@
-# Francisca Tupkeyi
+# FinaSec | Francisca Tupkeyi
 
-I’m a cybersecurity student pursuing SOC analyst roles. My portfolio documents how I investigate suspicious network activity, configure Windows security auditing, and verify vulnerability remediation in lab environments.
+**Cybersecurity & Information Technology Graduate · Security Operations Portfolio**
 
-## Start here
+*Investigate. Defend. Empower.*
 
-1. [Web01 SOC Investigation](https://github.com/FinaSec/web01-soc-investigation) — I correlated web access logs with Wireshark and Zeek evidence to build an incident timeline and identify what needed further investigation.
-2. [Wireshark Malware Traffic Analysis](https://github.com/FinaSec/wireshark-malware-traffic-analysis) — I identified the workstation associated with suspicious traffic using DHCP and NetBIOS evidence, then traced its DNS and HTTP activity.
-3. [Cybersecurity Home Lab](https://github.com/FinaSec/Cybersecurity_Home_LAb) — I configured Windows 11 logon auditing and account lockout policies and documented firewall validation in a separate lab.
-4. [Metasploitable Vulnerability Assessment](https://github.com/FinaSec/Metasploitable-Vulnerability-Assessment) — I used Nmap and Nessus to assess a lab host, remediated a weak VNC credential, and verified the result with a rescan.
-5. [Vulnerability Management in a Cyber Range](https://github.com/FinaSec/Vulnerability-Management-Cyber-Range) — I used Nmap for service discovery, compared Nikto and ZAP web findings, and assessed Windows 11 against a CIS benchmark in Wazuh.
+Welcome to FinaSec, my cybersecurity portfolio and technical lab journal. I focus on investigating suspicious activity, validating vulnerabilities, improving security controls, and communicating findings with clear, reproducible evidence.
 
-For infrastructure work, see [Proxmox Backup and Recovery](https://github.com/FinaSec/proxmox-backup-and-recovery) and my [IT Infrastructure Portfolio](https://github.com/FinaSec/IT-Infrastructure-Portfolio).
+I hold a B.S. in Cybersecurity and an associate degree in Information Technology. I am pursuing opportunities in SOC analysis, threat detection, incident response, and vulnerability management.
+
+## Featured investigations
+
+| Project | Technical focus | Documented outcome |
+|---|---|---|
+| [Web01 SOC Investigation](https://github.com/FinaSec/web01-soc-investigation) | Wireshark, Zeek, HTTP/DNS/TLS correlation | Reconstructed a suspicious outbound-connection timeline; identified evidence gaps and next investigative steps. |
+| [Malware Traffic Analysis](https://github.com/FinaSec/wireshark-malware-traffic-analysis) | PCAP triage, DNS/HTTP analysis, host identification | Identified the associated workstation and reconstructed suspicious web activity with packet-level references. |
+| [Cybersecurity Home Lab](https://github.com/FinaSec/Cybersecurity_Home_LAb) | Windows 11 ARM, VMware Fusion, logon auditing, account lockout | Configured authentication controls and auditing in my personal virtual lab; related controlled security assessments are documented separately. |
+| [Vulnerability Assessment & Remediation](https://github.com/FinaSec/Metasploitable-Vulnerability-Assessment) | Nmap, Nessus, validation and rescanning | Remediated a critical weak VNC credential and confirmed the scanner finding was no longer detected. |
+| [Cyber Range Vulnerability Management](https://github.com/FinaSec/Vulnerability-Management-Cyber-Range) | Nmap, Nikto, ZAP, Wazuh, PowerShell | Compared web vulnerability findings and documented a Windows 11 CIS configuration baseline. |
+
+## Additional technical projects
+
+- [Proxmox Backup & Recovery](https://github.com/FinaSec/proxmox-backup-and-recovery) — Virtual infrastructure, recovery testing and snapshot rollback.
+- [IT Infrastructure Portfolio](https://github.com/FinaSec/IT-Infrastructure-Portfolio) — Network design, Windows Server load balancing and web infrastructure.
+- [Cryptography Lab](https://github.com/FinaSec/Security-Cryptography-Home-Lab) — OpenSSL, AES and encryption-mode analysis.
+- [Software Security Maturity Assessment](https://github.com/FinaSec/BSIMM-Security-Assessment) — BSIMM activity mapping, governance and security improvement recommendations.
+
+## Toolset
+
+| Area | Tools and technologies |
+|---|---|
+| Security monitoring | Splunk, Wazuh, Windows Event Viewer |
+| Network and incident analysis | Wireshark, Zeek, Nmap |
+| Vulnerability assessment | Nessus, Nikto, OWASP ZAP |
+| Systems and virtualization | Windows, Linux, PowerShell, VMware Fusion, Proxmox |
+| Cryptography | OpenSSL, CrypTool |
+
+## Investigation standards
+
+- Define scope and work only in authorized environments.
+- Preserve relevant evidence and separate confirmed observations from hypotheses.
+- Prioritize findings by exposure and potential impact; validate remediation where documented.
+- State limitations and recommend next steps rather than overclaim results.
+
+The portfolio includes my personal home lab, authorized training/cyber-range environments, and scenario-based investigations. Each project identifies the relevant environment and evidence provenance. These are practical portfolio demonstrations, not claims of production client engagements.
+
+**Open to cybersecurity and SOC opportunities.**
