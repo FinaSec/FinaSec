@@ -8,6 +8,14 @@ Welcome to FinaSec, my cybersecurity portfolio and technical lab journal. I focu
 
 I hold a B.S. in Cybersecurity and an associate degree in Information Technology. I am pursuing opportunities in SOC analysis, threat detection, incident response, and vulnerability management.
 
+## Latest FinaSec lab video
+
+**Lab 001 — Investigating Suspicious Login Attempts**
+
+[Watch the full technical walkthrough on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7544586593169321984/) · [Explore the Windows hardening lab](https://github.com/FinaSec/Cybersecurity_Home_LAb/tree/main/windows-hardening)
+
+Windows Event IDs 4624/4625, logon auditing, Splunk investigation concepts, and SOC triage.
+
 ## Featured investigations
 
 | Project | Technical focus | Documented outcome |
