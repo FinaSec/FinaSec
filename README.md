@@ -12,7 +12,7 @@ I hold a B.S. in Cybersecurity and an associate degree in Information Technology
 
 **Lab 001 — Investigating Suspicious Login Attempts**
 
-[Watch the full technical walkthrough on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7544586593169321984/) · [Explore the Windows hardening lab](https://github.com/FinaSec/Cybersecurity_Home_LAb/tree/main/windows-hardening)
+[Watch the full technical walkthrough on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7544816766414348288/) · [Explore the Windows hardening lab](https://github.com/FinaSec/Cybersecurity_Home_LAb/tree/main/windows-hardening)
 
 Windows Event IDs 4624/4625, logon auditing, Splunk investigation concepts, and SOC triage.
 
